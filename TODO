@@ -1,0 +1,106 @@
+- update gui for all features
+- analysis/charts
+- preprocess and categorize data by same matrix
+
+2️⃣ Feature Extraction
+- visualizing mazes
+- resizing / normalizing data
+- converting to CNN inputs (machine learning-ready)
+
+3️⃣ Train a CNN to Classify Mazes
+Goal:
+- Train a neural network to classify whether a maze has a valid path from start to goal.
+
+Steps:
+- Use BFS/A* to compute if a maze is solvable → use that as a training label.
+- Train a Convolutional Neural Network (CNN) on the 2D maze image.
+
+You learn:
+✔ supervised learning
+✔ CNN basics
+✔ training/validation splits
+✔ accuracy/loss curves
+
+4️⃣ Reinforcement Learning (RL) Agent to Navigate the Maze
+You can train an agent:
+- The agent starts at a random location
+
+Goal: find the exit
+
+Reward:
++1 for reaching the goal
+-1 for hitting walls
+-0.01 per step to encourage shorter paths
+
+Algorithms you can learn:
+- Q-learning
+- Deep Q-Networks (DQN)
+- Policy Gradients
+- A2C/PPO (more advanced)
+
+This teaches:
+✔ states / actions
+✔ rewards
+✔ exploration vs exploitation
+✔ neural network policies
+✔ training an AI that learns from experience
+
+5️⃣ Generate New Mazes Using AI (GAN / Diffusion)
+You can train a Generative Model to create new mazes:
+- GAN (Generative Adversarial Network)
+- VAE (Variational Autoencoder)
+or even Diffusion models (like simplified Stable Diffusion for grids)
+
+Learning outcomes:
+✔ generative modeling
+✔ training a discriminator
+✔ forcing a generator to learn maze structure
+
+6️⃣ End-to-End ML: Solve the Maze with CNN + RL
+One advanced project:
+- Use a CNN to process maze images
+- Use RL on top to control the agent
+This is basically a simplified version of how AlphaGo works (CNN → decision model).
+
+
+-------------------------------------------------------------------------
+Step 2: Define a learning problem
+You can use this dataset for multiple AI/ML tasks:
+
+A) Supervised Learning
+- Predict something about the maze.
+- Example: Given a maze, predict if there’s a path from start to finish.
+- Label each maze 0 (no path) or 1 (path exists).
+- Train a neural network or tree-based model on maze grids.
+
+B) Reinforcement Learning (RL)
+- Treat the maze as an environment.
+- Train an agent to navigate from start to goal using RL.
+- Frameworks like OpenAI Gym or Stable Baselines are perfect.
+- The maze dataset can initialize different environments.
+
+C) Pathfinding / AI algorithms
+- Use AI search algorithms:
+- BFS (Breadth-First Search)
+- DFS (Depth-First Search)
+- A* algorithm
+
+Step 3: Preprocessing
+Before feeding it to ML models:
+- Ensure all mazes are the same size. If not, resize them or pad.
+
+Step 4: Machine Learning Ideas
+1. CNN for Maze Recognition
+- Treat maze as an image.
+- Task: classify maze features (e.g., solvable or unsolvable, maze type).
+- CNN can learn patterns like “corridors” or “walls”.
+
+2. RL Agent
+- Define start (x1, y1) and goal (x2, y2).
+- Use dataset to generate training environments.
+- Train Q-learning or Deep Q-Network to solve mazes.
+
+3. Maze Generation
+- Train a Generative Model (GAN/Autoencoder) to create new mazes.
+
+-------------------------------------------------------------------------
